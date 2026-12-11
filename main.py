@@ -1,4 +1,7 @@
 # main.py
+import utils.http_session
+import utils.transport
+import utils.session
 from fastapi import FastAPI
 from dotenv import load_dotenv
 import os
